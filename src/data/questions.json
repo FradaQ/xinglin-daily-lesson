@@ -1,0 +1,364 @@
+[
+  {
+    "id": "q_worldview_001",
+    "type": "single_choice",
+    "prompt": "中医整体观强调什么？",
+    "knowledgePointIds": ["kp_tcm_worldview"],
+    "difficulty": 1,
+    "options": [
+      { "id": "a", "text": "只看一个孤立部位" },
+      { "id": "b", "text": "人体内部和人与环境相互联系" },
+      { "id": "c", "text": "只背固定结论" }
+    ],
+    "answer": { "optionId": "b" },
+    "explanation": "整体观强调人体自身以及人与环境之间的联系。",
+    "wrongAnswerExplanations": {
+      "a": "整体观恰恰提醒我们不要只看孤立部位。",
+      "c": "中医学习需要理解关系和方法，而不是只背结论。"
+    },
+    "reviewWeight": 2,
+    "tags": ["concept"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_worldview_002",
+    "type": "true_false",
+    "prompt": "整体观等于可以随意解释任何现象。",
+    "knowledgePointIds": ["kp_tcm_worldview"],
+    "difficulty": 1,
+    "options": [
+      { "id": "true", "text": "对" },
+      { "id": "false", "text": "错" }
+    ],
+    "answer": { "optionId": "false" },
+    "explanation": "整体观是一种观察框架，不等于脱离证据任意解释。",
+    "wrongAnswerExplanations": {
+      "true": "整体观不是万能解释，它仍然需要清晰的依据和边界。"
+    },
+    "reviewWeight": 2,
+    "tags": ["misunderstanding"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_pattern_001",
+    "type": "single_choice",
+    "prompt": "辨证论治的基本顺序更接近哪一项？",
+    "knowledgePointIds": ["kp_pattern_treatment"],
+    "difficulty": 1,
+    "options": [
+      { "id": "a", "text": "先辨清状态，再讨论方法" },
+      { "id": "b", "text": "先背方名，再找症状" },
+      { "id": "c", "text": "只看一个症状就下结论" }
+    ],
+    "answer": { "optionId": "a" },
+    "explanation": "辨证论治强调先综合分析状态，再讨论治法。",
+    "wrongAnswerExplanations": {
+      "b": "这是倒置了学习顺序，也容易造成误用。",
+      "c": "辨证不能只看单个孤立表现。"
+    },
+    "reviewWeight": 3,
+    "tags": ["concept", "safety"],
+    "riskLevel": "medium",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_pattern_002",
+    "type": "true_false",
+    "prompt": "学习辨证概念后，就可以给自己做诊断。",
+    "knowledgePointIds": ["kp_pattern_treatment"],
+    "difficulty": 1,
+    "options": [
+      { "id": "true", "text": "对" },
+      { "id": "false", "text": "错" }
+    ],
+    "answer": { "optionId": "false" },
+    "explanation": "辨证需要系统训练和专业资质，本 App 只用于知识学习。",
+    "wrongAnswerExplanations": {
+      "true": "这是安全边界问题。学习概念不等于具备诊疗能力。"
+    },
+    "reviewWeight": 4,
+    "tags": ["safety", "misunderstanding"],
+    "riskLevel": "medium",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_definition_001",
+    "type": "single_choice",
+    "prompt": "“阴阳”在中医里更接近哪一种理解？",
+    "knowledgePointIds": ["kp_yin_yang_definition"],
+    "difficulty": 1,
+    "options": [
+      { "id": "a", "text": "两个固定物质" },
+      { "id": "b", "text": "一组相对属性关系" },
+      { "id": "c", "text": "一种疾病名称" }
+    ],
+    "answer": { "optionId": "b" },
+    "explanation": "阴阳不是固定物质，而是用来描述相对属性和动态关系的概念。",
+    "wrongAnswerExplanations": {
+      "a": "这是常见误区。阴阳不是两个具体物质。",
+      "c": "阴阳属于基础理论概念，不是疾病名称。"
+    },
+    "reviewWeight": 3,
+    "tags": ["concept", "common_misunderstanding"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_definition_002",
+    "type": "single_choice",
+    "prompt": "下列哪一项通常偏阳？",
+    "knowledgePointIds": ["kp_yin_yang_definition"],
+    "difficulty": 1,
+    "options": [
+      { "id": "a", "text": "寒凉" },
+      { "id": "b", "text": "静止" },
+      { "id": "c", "text": "明亮" }
+    ],
+    "answer": { "optionId": "c" },
+    "explanation": "明亮、温热、活动、上升等属性通常偏阳。",
+    "wrongAnswerExplanations": {
+      "a": "寒凉通常偏阴。",
+      "b": "静止通常偏阴。"
+    },
+    "reviewWeight": 2,
+    "tags": ["classification"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_definition_003",
+    "type": "true_false",
+    "prompt": "阳就是好，阴就是不好。",
+    "knowledgePointIds": ["kp_yin_yang_definition"],
+    "difficulty": 1,
+    "options": [
+      { "id": "true", "text": "对" },
+      { "id": "false", "text": "错" }
+    ],
+    "answer": { "optionId": "false" },
+    "explanation": "阴阳不是好坏评价，二者都不可缺少。",
+    "wrongAnswerExplanations": {
+      "true": "阴阳不是价值判断，不能简单理解成好坏。"
+    },
+    "reviewWeight": 3,
+    "tags": ["misunderstanding"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_relative_001",
+    "type": "single_choice",
+    "prompt": "判断阴阳属性时，最应该先注意什么？",
+    "knowledgePointIds": ["kp_yin_yang_relative"],
+    "difficulty": 1,
+    "options": [
+      { "id": "a", "text": "它和什么对象比较" },
+      { "id": "b", "text": "它的名字好不好听" },
+      { "id": "c", "text": "它是否永远不变" }
+    ],
+    "answer": { "optionId": "a" },
+    "explanation": "阴阳判断依赖比较对象和具体情境。",
+    "wrongAnswerExplanations": {
+      "b": "阴阳不是根据名称或喜好判断。",
+      "c": "阴阳属性不是永久固定标签。"
+    },
+    "reviewWeight": 3,
+    "tags": ["concept"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_relative_002",
+    "type": "true_false",
+    "prompt": "同一个事物在不同参照下，阴阳属性可能发生变化。",
+    "knowledgePointIds": ["kp_yin_yang_relative"],
+    "difficulty": 1,
+    "options": [
+      { "id": "true", "text": "对" },
+      { "id": "false", "text": "错" }
+    ],
+    "answer": { "optionId": "true" },
+    "explanation": "这正是阴阳相对性的重点。",
+    "wrongAnswerExplanations": {
+      "false": "阴阳不是固定标签，要看比较对象。"
+    },
+    "reviewWeight": 2,
+    "tags": ["concept"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_interdependence_001",
+    "type": "single_choice",
+    "prompt": "“阴阳互根互用”强调什么？",
+    "knowledgePointIds": ["kp_yin_yang_interdependence"],
+    "difficulty": 2,
+    "options": [
+      { "id": "a", "text": "阴阳彼此依存、相互为用" },
+      { "id": "b", "text": "阴阳互不相关" },
+      { "id": "c", "text": "只有阳重要" }
+    ],
+    "answer": { "optionId": "a" },
+    "explanation": "互根互用强调阴阳既不同，又相互依存。",
+    "wrongAnswerExplanations": {
+      "b": "阴阳关系的重点之一就是相互联系。",
+      "c": "阴阳没有谁绝对更重要。"
+    },
+    "reviewWeight": 3,
+    "tags": ["concept"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_interdependence_002",
+    "type": "single_choice",
+    "prompt": "下列哪组更适合帮助理解互根互用？",
+    "knowledgePointIds": ["kp_yin_yang_interdependence"],
+    "difficulty": 2,
+    "options": [
+      { "id": "a", "text": "活动与休息" },
+      { "id": "b", "text": "铅笔与石头" },
+      { "id": "c", "text": "桌子与云朵" }
+    ],
+    "answer": { "optionId": "a" },
+    "explanation": "活动和休息相互配合，能帮助理解阴阳互根互用。",
+    "wrongAnswerExplanations": {
+      "b": "这组关系缺少明显的相互支撑。",
+      "c": "这组关系不适合表达互根互用。"
+    },
+    "reviewWeight": 2,
+    "tags": ["example"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_change_001",
+    "type": "single_choice",
+    "prompt": "阴阳消长转化说明阴阳关系具有什么特点？",
+    "knowledgePointIds": ["kp_yin_yang_change"],
+    "difficulty": 2,
+    "options": [
+      { "id": "a", "text": "固定不变" },
+      { "id": "b", "text": "动态变化" },
+      { "id": "c", "text": "完全无关" }
+    ],
+    "answer": { "optionId": "b" },
+    "explanation": "消长转化强调阴阳关系处在动态变化中。",
+    "wrongAnswerExplanations": {
+      "a": "阴阳不是静止标签。",
+      "c": "阴阳强调的是关系。"
+    },
+    "reviewWeight": 3,
+    "tags": ["concept"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_change_002",
+    "type": "true_false",
+    "prompt": "阴阳转化可以理解成任意变化、随便替换概念。",
+    "knowledgePointIds": ["kp_yin_yang_change"],
+    "difficulty": 2,
+    "options": [
+      { "id": "true", "text": "对" },
+      { "id": "false", "text": "错" }
+    ],
+    "answer": { "optionId": "false" },
+    "explanation": "转化需要条件和过程，不是任意变化。",
+    "wrongAnswerExplanations": {
+      "true": "这是误区。动态变化并不等于随意解释。"
+    },
+    "reviewWeight": 3,
+    "tags": ["misunderstanding"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_application_001",
+    "type": "single_choice",
+    "prompt": "学习阴阳理论后，正确的使用方式是？",
+    "knowledgePointIds": ["kp_yin_yang_application"],
+    "difficulty": 2,
+    "options": [
+      { "id": "a", "text": "理解中医理论语言和思维框架" },
+      { "id": "b", "text": "直接给自己下诊断" },
+      { "id": "c", "text": "直接决定用药" }
+    ],
+    "answer": { "optionId": "a" },
+    "explanation": "阴阳学习用于理解理论框架，不用于自诊自疗。",
+    "wrongAnswerExplanations": {
+      "b": "诊断需要专业训练和资质。",
+      "c": "本 App 不提供用药建议。"
+    },
+    "reviewWeight": 4,
+    "tags": ["safety"],
+    "riskLevel": "medium",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_yin_yang_application_002",
+    "type": "true_false",
+    "prompt": "本 App 的中医内容可以替代就医建议。",
+    "knowledgePointIds": ["kp_yin_yang_application"],
+    "difficulty": 1,
+    "options": [
+      { "id": "true", "text": "对" },
+      { "id": "false", "text": "错" }
+    ],
+    "answer": { "optionId": "false" },
+    "explanation": "本 App 只用于知识学习，不替代专业医疗建议。",
+    "wrongAnswerExplanations": {
+      "true": "这是必须避免的误解。"
+    },
+    "reviewWeight": 5,
+    "tags": ["safety"],
+    "riskLevel": "medium",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_five_phases_concept_001",
+    "type": "single_choice",
+    "prompt": "五行更适合被理解为？",
+    "knowledgePointIds": ["kp_five_phases_concept"],
+    "difficulty": 2,
+    "options": [
+      { "id": "a", "text": "五种静态材料" },
+      { "id": "b", "text": "属性和关系的分类模型" },
+      { "id": "c", "text": "固定的个人性格标签" }
+    ],
+    "answer": { "optionId": "b" },
+    "explanation": "五行重点在属性和关系，不只是材料名称。",
+    "wrongAnswerExplanations": {
+      "a": "这是常见误区。",
+      "c": "五行不能被简化为性格标签。"
+    },
+    "reviewWeight": 3,
+    "tags": ["concept"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  },
+  {
+    "id": "q_five_phases_generation_001",
+    "type": "single_choice",
+    "prompt": "五行相生的常见顺序是？",
+    "knowledgePointIds": ["kp_five_phases_generation"],
+    "difficulty": 2,
+    "options": [
+      { "id": "a", "text": "木生火，火生土，土生金，金生水，水生木" },
+      { "id": "b", "text": "木生金，金生火，火生水，水生土，土生木" },
+      { "id": "c", "text": "水生火，火生金，金生木，木生土，土生水" }
+    ],
+    "answer": { "optionId": "a" },
+    "explanation": "五行相生常记为木、火、土、金、水循环相生。",
+    "wrongAnswerExplanations": {
+      "b": "这个顺序不符合常见相生关系。",
+      "c": "这个顺序不符合常见相生关系。"
+    },
+    "reviewWeight": 3,
+    "tags": ["recall"],
+    "riskLevel": "low",
+    "contentStatus": "approved"
+  }
+]

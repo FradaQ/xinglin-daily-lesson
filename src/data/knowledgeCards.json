@@ -1,0 +1,122 @@
+[
+  {
+    "id": "card_tcm_worldview",
+    "knowledgePointId": "kp_tcm_worldview",
+    "title": "整体观",
+    "oneLineSummary": "整体观强调人体内部、人与环境之间是相互联系的整体。",
+    "explanation": "学习中医时，需要从联系中理解人体状态，而不是只看孤立部位。",
+    "example": "睡眠、情绪、食欲和白天精神常常互相影响。",
+    "commonMistake": "整体观不是万能解释，也不是可以随意联想。",
+    "relatedCardIds": ["card_pattern_treatment"],
+    "practiceQuestionIds": ["q_worldview_001", "q_worldview_002"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_pattern_treatment",
+    "knowledgePointId": "kp_pattern_treatment",
+    "title": "辨证论治",
+    "oneLineSummary": "辨证论治是先分析证候，再确定治法的中医思维方式。",
+    "explanation": "它强调综合信息形成判断，而不是只依据病名或单个表现。",
+    "example": "同样怕冷，背后的状态可能不同，需要综合分析。",
+    "commonMistake": "理解辨证概念不等于可以自我诊断。",
+    "relatedCardIds": ["card_tcm_worldview", "card_yin_yang_definition"],
+    "practiceQuestionIds": ["q_pattern_001", "q_pattern_002"],
+    "safetyNotice": {
+      "level": "medium",
+      "message": "本卡片只用于概念学习，不用于个人诊断。",
+      "displayMode": "inline",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_yin_yang_definition",
+    "knowledgePointId": "kp_yin_yang_definition",
+    "title": "阴阳",
+    "oneLineSummary": "阴阳是描述事物相对属性和动态关系的一组概念。",
+    "explanation": "阴阳不是两个具体物质，而是一种观察和归纳关系的方法。",
+    "example": "白天相对夜晚偏阳，夜晚相对白天偏阴。",
+    "commonMistake": "不要把阴阳理解成好坏对立。",
+    "relatedCardIds": ["card_yin_yang_relative", "card_yin_yang_interdependence"],
+    "practiceQuestionIds": ["q_yin_yang_definition_001", "q_yin_yang_definition_002"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_yin_yang_relative",
+    "knowledgePointId": "kp_yin_yang_relative",
+    "title": "阴阳相对性",
+    "oneLineSummary": "阴阳属性要放在比较关系里理解。",
+    "explanation": "同一事物在不同参照下可能表现出不同阴阳属性。",
+    "example": "温相对寒偏阳，但相对热又不算阳盛。",
+    "commonMistake": "不要把阴阳当作永久固定标签。",
+    "relatedCardIds": ["card_yin_yang_definition", "card_yin_yang_interdependence"],
+    "practiceQuestionIds": ["q_yin_yang_relative_001", "q_yin_yang_relative_002"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_yin_yang_interdependence",
+    "knowledgePointId": "kp_yin_yang_interdependence",
+    "title": "阴阳互根互用",
+    "oneLineSummary": "阴阳彼此依存，任何一方都不能脱离另一方单独存在。",
+    "explanation": "阴阳既相互制约，也相互支撑。",
+    "example": "活动和休息相互配合，才能维持日常状态。",
+    "commonMistake": "不要只看到对立，而忽略相互依存。",
+    "relatedCardIds": ["card_yin_yang_relative", "card_yin_yang_change"],
+    "practiceQuestionIds": ["q_yin_yang_interdependence_001"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_yin_yang_change",
+    "knowledgePointId": "kp_yin_yang_change",
+    "title": "阴阳消长转化",
+    "oneLineSummary": "阴阳关系处在动态变化中，可以此消彼长并在一定条件下转化。",
+    "explanation": "消长转化强调过程、条件和趋势。",
+    "example": "一天之中，阳的趋势从清晨到正午增强，从傍晚到夜晚减弱。",
+    "commonMistake": "动态变化不等于任意解释。",
+    "relatedCardIds": ["card_yin_yang_interdependence", "card_yin_yang_application"],
+    "practiceQuestionIds": ["q_yin_yang_change_001"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_yin_yang_application",
+    "knowledgePointId": "kp_yin_yang_application",
+    "title": "阴阳应用边界",
+    "oneLineSummary": "阴阳帮助理解中医理论，但不能替代专业诊断。",
+    "explanation": "学阴阳是建立理论语言，不是给个人健康状态下结论。",
+    "example": "“偏寒”“偏热”等表达必须放在完整辨证语境中。",
+    "commonMistake": "不要根据几个词自行判断治疗或用药。",
+    "relatedCardIds": ["card_yin_yang_definition", "card_five_phases_concept"],
+    "practiceQuestionIds": ["q_yin_yang_application_001", "q_yin_yang_application_002"],
+    "safetyNotice": {
+      "level": "medium",
+      "message": "本卡片不构成诊断、治疗或用药建议。",
+      "displayMode": "inline",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_five_phases_concept",
+    "knowledgePointId": "kp_five_phases_concept",
+    "title": "五行",
+    "oneLineSummary": "五行是用木、火、土、金、水概括事物属性和关系的分类模型。",
+    "explanation": "五行不是五种静态材料，重点在属性、趋势和相互关系。",
+    "example": "木可帮助记忆生发、条达；火可帮助记忆温热、向上。",
+    "commonMistake": "不要把五行机械套用于所有现象。",
+    "relatedCardIds": ["card_five_phases_generation"],
+    "practiceQuestionIds": ["q_five_phases_concept_001"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "card_five_phases_generation",
+    "knowledgePointId": "kp_five_phases_generation",
+    "title": "五行相生",
+    "oneLineSummary": "相生描述五行之间依次资生、促进的关系。",
+    "explanation": "常见顺序为木生火、火生土、土生金、金生水、水生木。",
+    "example": "木生火可用木材助燃来辅助记忆。",
+    "commonMistake": "相生是理论关系，不是诊疗结论。",
+    "relatedCardIds": ["card_five_phases_concept"],
+    "practiceQuestionIds": ["q_five_phases_generation_001"],
+    "contentStatus": "approved"
+  }
+]

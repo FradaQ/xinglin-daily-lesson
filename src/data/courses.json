@@ -1,0 +1,14 @@
+[
+  {
+    "id": "course_tcm_foundation_001",
+    "title": "中医基础入门",
+    "subtitle": "每天 10 分钟，系统理解中医基础理论",
+    "description": "面向零基础学习者的中医入门路径，从整体观、阴阳、五行开始建立稳定的理论框架。",
+    "audience": ["中医零基础兴趣学习者", "希望系统补基础的初阶学习者", "家庭健康管理关注者"],
+    "learningGoals": ["理解中医整体观", "掌握阴阳五行的基础概念", "建立安全的知识学习边界"],
+    "estimatedDays": 45,
+    "dailyMinutes": 10,
+    "contentStatus": "approved",
+    "version": "0.1.0"
+  }
+]

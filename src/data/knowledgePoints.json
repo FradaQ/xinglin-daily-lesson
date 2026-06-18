@@ -1,0 +1,213 @@
+[
+  {
+    "id": "kp_tcm_worldview",
+    "title": "整体观",
+    "aliases": ["中医整体观"],
+    "category": "basic_theory",
+    "moduleId": "module_tcm_worldview",
+    "difficulty": 1,
+    "definitionShort": "整体观强调人体内部、人与环境之间是相互联系的整体。",
+    "definitionFull": "中医整体观认为人体各部分之间不是孤立存在的，人的状态也会受到季节、环境、情志、起居等因素影响。",
+    "plainLanguageExplanation": "学习中医时，不能只看一个孤立部位，而要看到它和全身状态、生活环境之间的关系。",
+    "examples": ["睡眠、情绪、饮食和季节变化，都可能影响人的整体状态。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "整体观等于什么都能解释。",
+        "correction": "整体观是一种观察框架，不等于可以脱离证据随意解释。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": [],
+    "relatedKnowledgePointIds": ["kp_pattern_treatment"],
+    "riskLevel": "low",
+    "safetyTags": ["education_only"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_pattern_treatment",
+    "title": "辨证论治",
+    "aliases": ["辨证", "论治"],
+    "category": "basic_theory",
+    "moduleId": "module_tcm_worldview",
+    "difficulty": 1,
+    "definitionShort": "辨证论治是先分析证候，再确定治法的中医思维方式。",
+    "definitionFull": "辨证论治强调不只看病名或单个症状，而是综合表现、病因病机和体质状态形成证候判断，再讨论治法。",
+    "plainLanguageExplanation": "同样的表现，背后的状态可能不同；不同表现，也可能指向相近的状态。",
+    "examples": ["怕冷、疲乏、饮食状态等信息在中医辨证中都可能被综合考虑。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "学会辨证就可以自己诊断。",
+        "correction": "辨证需要系统训练和临床资质，本 App 只做知识学习。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_tcm_worldview"],
+    "relatedKnowledgePointIds": ["kp_yin_yang_definition"],
+    "riskLevel": "medium",
+    "safetyTags": ["education_only", "no_self_diagnosis"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_yin_yang_definition",
+    "title": "阴阳的基本定义",
+    "aliases": ["阴阳", "阴阳学说"],
+    "category": "basic_theory",
+    "moduleId": "module_yin_yang",
+    "difficulty": 1,
+    "definitionShort": "阴阳是描述事物相对属性和动态关系的一组概念。",
+    "definitionFull": "阴阳不是两个具体物质，而是一种观察和归纳事物属性关系的方法。通常明亮、温热、活动、上升、外向等属性偏阳；晦暗、寒凉、静止、下降、内守等属性偏阴。",
+    "plainLanguageExplanation": "阴阳更像是一种比较方式。它帮助我们理解事物之间的相对关系，而不是给事物贴一个永远不变的标签。",
+    "examples": ["白天相对夜晚偏阳，夜晚相对白天偏阴。", "动相对静偏阳，静相对动偏阴。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "阴阳是两个固定物质。",
+        "correction": "阴阳不是固定物质，而是相对属性和动态关系。"
+      },
+      {
+        "wrongIdea": "阳就是好，阴就是不好。",
+        "correction": "阴阳没有好坏之分，二者都不可缺少。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_pattern_treatment"],
+    "relatedKnowledgePointIds": ["kp_yin_yang_relative", "kp_yin_yang_interdependence"],
+    "riskLevel": "low",
+    "safetyTags": ["education_only"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_yin_yang_relative",
+    "title": "阴阳的相对性",
+    "aliases": ["阴阳相对"],
+    "category": "basic_theory",
+    "moduleId": "module_yin_yang",
+    "difficulty": 1,
+    "definitionShort": "阴阳属性要放在比较关系里理解，不是永久固定的标签。",
+    "definitionFull": "同一事物在不同参照下可能表现出不同的阴阳属性。比如白天相对夜晚偏阳，但上午和下午相比，又可以从阳气升降角度继续细分。",
+    "plainLanguageExplanation": "问一个东西属阴还是属阳，常常要先问：它在和什么比较？",
+    "examples": ["热相对寒偏阳，但温相对热又可以偏阴。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "某个事物只能永远属阴或永远属阳。",
+        "correction": "阴阳判断依赖比较对象和具体情境。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_yin_yang_definition"],
+    "relatedKnowledgePointIds": ["kp_yin_yang_interdependence"],
+    "riskLevel": "low",
+    "safetyTags": ["education_only"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_yin_yang_interdependence",
+    "title": "阴阳互根互用",
+    "aliases": ["阴阳相互依存"],
+    "category": "basic_theory",
+    "moduleId": "module_yin_yang",
+    "difficulty": 2,
+    "definitionShort": "阴阳彼此依存，任何一方都不能脱离另一方单独存在。",
+    "definitionFull": "阴阳互根互用强调阴和阳相互为根、相互为用。没有阴的基础，阳无所依；没有阳的推动，阴也难以发挥作用。",
+    "plainLanguageExplanation": "它不是两个敌人，而是一组互相支撑的关系。",
+    "examples": ["白天和夜晚共同构成一日的节律。", "活动和休息共同维持人的日常状态。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "阴阳只是对立关系。",
+        "correction": "阴阳既对立制约，也相互依存。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_yin_yang_relative"],
+    "relatedKnowledgePointIds": ["kp_yin_yang_change"],
+    "riskLevel": "low",
+    "safetyTags": ["education_only"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_yin_yang_change",
+    "title": "阴阳消长转化",
+    "aliases": ["阴阳消长", "阴阳转化"],
+    "category": "basic_theory",
+    "moduleId": "module_yin_yang",
+    "difficulty": 2,
+    "definitionShort": "阴阳关系处在动态变化中，可以此消彼长，也可能在一定条件下相互转化。",
+    "definitionFull": "阴阳消长转化说明事物关系不是静止的。阳长则阴相对消，阴长则阳相对消；发展到一定条件，也可能出现属性转化。",
+    "plainLanguageExplanation": "阴阳不是拍照定格，而更像一段持续变化的视频。",
+    "examples": ["一天中从清晨到正午，阳的趋势逐渐增强；从傍晚到夜晚，阴的趋势逐渐明显。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "消长转化就是任意变化。",
+        "correction": "转化需要条件和过程，不是随意替换概念。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_yin_yang_interdependence"],
+    "relatedKnowledgePointIds": ["kp_yin_yang_application"],
+    "riskLevel": "low",
+    "safetyTags": ["education_only"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_yin_yang_application",
+    "title": "阴阳在中医中的应用边界",
+    "aliases": ["阴阳应用"],
+    "category": "basic_theory",
+    "moduleId": "module_yin_yang",
+    "difficulty": 2,
+    "definitionShort": "阴阳可帮助理解中医理论，但不能直接替代专业诊断。",
+    "definitionFull": "阴阳可以用于概括人体功能状态、病理变化和治法思路，但真实诊疗需要更完整的信息和专业资质。",
+    "plainLanguageExplanation": "学阴阳是建立思维框架，不是用几个词给自己下结论。",
+    "examples": ["“偏寒”“偏热”等表达需要结合具体辨证语境理解。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "知道阴阳就能判断自己该怎么调理。",
+        "correction": "本 App 不提供个体化诊断、治疗或用药建议。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_yin_yang_change"],
+    "relatedKnowledgePointIds": ["kp_five_phases_concept"],
+    "riskLevel": "medium",
+    "safetyTags": ["education_only", "no_self_diagnosis"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_five_phases_concept",
+    "title": "五行的基本含义",
+    "aliases": ["五行", "木火土金水"],
+    "category": "basic_theory",
+    "moduleId": "module_five_phases",
+    "difficulty": 2,
+    "definitionShort": "五行是用木、火、土、金、水概括事物属性和关系的分类模型。",
+    "definitionFull": "五行不是五种静态材料，而是古人用于描述事物属性、变化趋势和相互关系的一套模型。",
+    "plainLanguageExplanation": "五行更像一张关系图，帮助学习者理解分类和变化。",
+    "examples": ["木常用于概括生发、条达的特性；火常用于概括温热、向上的特性。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "五行就是五种物质。",
+        "correction": "五行重点在属性和关系，不只是材料名称。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_yin_yang_application"],
+    "relatedKnowledgePointIds": ["kp_five_phases_generation"],
+    "riskLevel": "low",
+    "safetyTags": ["education_only"],
+    "contentStatus": "approved"
+  },
+  {
+    "id": "kp_five_phases_generation",
+    "title": "五行相生",
+    "aliases": ["相生"],
+    "category": "basic_theory",
+    "moduleId": "module_five_phases",
+    "difficulty": 2,
+    "definitionShort": "相生描述五行之间依次资生、促进的关系。",
+    "definitionFull": "五行相生常表述为木生火、火生土、土生金、金生水、水生木，用于学习事物之间的支持和生成关系。",
+    "plainLanguageExplanation": "相生是“谁支持谁”的关系线索，而不是机械套公式。",
+    "examples": ["木生火可从木材助燃的比喻帮助记忆。"],
+    "commonMisunderstandings": [
+      {
+        "wrongIdea": "相生关系可以直接解释所有健康问题。",
+        "correction": "相生是理论学习框架，不是诊疗结论。"
+      }
+    ],
+    "prerequisiteKnowledgePointIds": ["kp_five_phases_concept"],
+    "relatedKnowledgePointIds": [],
+    "riskLevel": "low",
+    "safetyTags": ["education_only"],
+    "contentStatus": "approved"
+  }
+]

@@ -1,0 +1,333 @@
+[
+  {
+    "id": "lesson_tcm_worldview",
+    "moduleId": "module_tcm_worldview",
+    "order": 1,
+    "title": "中医怎么看人体",
+    "shortTitle": "整体观入门",
+    "estimatedMinutes": 4,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_tcm_worldview",
+    "supportingKnowledgePointIds": [],
+    "prerequisiteLessonIds": [],
+    "summaryCardId": "card_tcm_worldview",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "先看整体，再看局部",
+        "body": "中医学习强调整体观：人体内部互相联系，人的状态也会受到环境、季节、作息和情志影响。",
+        "keyTerms": ["整体观", "人与环境", "身心相关"]
+      },
+      {
+        "type": "example",
+        "title": "生活化理解",
+        "body": "一个人睡不好时，精神、食欲、情绪和白天状态都可能一起变化。整体观提醒我们不要只盯着一个孤立点。",
+        "everydayAnalogy": "像看一座花园，要看土壤、阳光、水分和植物之间的关系。"
+      }
+    ],
+    "questionIds": ["q_worldview_001", "q_worldview_002"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本关仅用于中医理论学习，不构成诊断、治疗或用药建议。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_pattern_treatment",
+    "moduleId": "module_tcm_worldview",
+    "order": 2,
+    "title": "整体观与辨证论治",
+    "shortTitle": "辨证论治",
+    "estimatedMinutes": 5,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_pattern_treatment",
+    "supportingKnowledgePointIds": ["kp_tcm_worldview"],
+    "prerequisiteLessonIds": ["lesson_tcm_worldview"],
+    "summaryCardId": "card_pattern_treatment",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "什么是辨证论治",
+        "body": "辨证论治是先综合分析表现和状态，形成证候判断，再讨论治法的中医思维方式。",
+        "keyTerms": ["辨证", "论治", "证候"]
+      },
+      {
+        "type": "memory_hook",
+        "body": "记住一个顺序：先辨清状态，再讨论方法。初学阶段只学框架，不做自我诊断。"
+      }
+    ],
+    "questionIds": ["q_pattern_001", "q_pattern_002"],
+    "safetyNotice": {
+      "level": "medium",
+      "message": "辨证需要专业训练，本内容只用于理解概念，不用于判断个人健康状态。",
+      "displayMode": "inline",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_yin_yang_definition",
+    "moduleId": "module_yin_yang",
+    "order": 3,
+    "title": "阴阳不是两个固定东西",
+    "shortTitle": "阴阳定义",
+    "estimatedMinutes": 4,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_yin_yang_definition",
+    "supportingKnowledgePointIds": [],
+    "prerequisiteLessonIds": ["lesson_pattern_treatment"],
+    "summaryCardId": "card_yin_yang_definition",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "阴阳是一种关系语言",
+        "body": "阴阳用来描述事物相对属性和动态关系。它不是两个固定物质，也不是好坏评价。",
+        "keyTerms": ["相对属性", "动态关系", "阴阳"]
+      },
+      {
+        "type": "compare",
+        "title": "常见属性对照",
+        "pairs": [
+          { "left": "阳：明亮", "right": "阴：晦暗", "explanation": "明暗是一组相对属性。" },
+          { "left": "阳：温热", "right": "阴：寒凉", "explanation": "寒热要放在比较中理解。" },
+          { "left": "阳：活动", "right": "阴：静止", "explanation": "动静也可作为入门对照。" }
+        ]
+      }
+    ],
+    "questionIds": ["q_yin_yang_definition_001", "q_yin_yang_definition_002", "q_yin_yang_definition_003"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本关只讲基础理论概念，不用于判断个人体质或健康状态。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_yin_yang_relative",
+    "moduleId": "module_yin_yang",
+    "order": 4,
+    "title": "阴阳要放在比较里理解",
+    "shortTitle": "阴阳相对性",
+    "estimatedMinutes": 5,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_yin_yang_relative",
+    "supportingKnowledgePointIds": ["kp_yin_yang_definition"],
+    "prerequisiteLessonIds": ["lesson_yin_yang_definition"],
+    "summaryCardId": "card_yin_yang_relative",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "先问：和什么比较？",
+        "body": "阴阳不是永久贴在事物上的标签。一个属性偏阴还是偏阳，要看它和什么对象比较。",
+        "keyTerms": ["相对性", "比较对象"]
+      },
+      {
+        "type": "example",
+        "title": "上午和下午",
+        "body": "白天相对夜晚偏阳，但在一天内部，上午和下午又可以从阳气升降角度继续比较。",
+        "everydayAnalogy": "像温度：25 度比 10 度热，但比 38 度又不算热。"
+      }
+    ],
+    "questionIds": ["q_yin_yang_relative_001", "q_yin_yang_relative_002"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本关只讲理论关系，不提供体质判断。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_yin_yang_interdependence",
+    "moduleId": "module_yin_yang",
+    "order": 5,
+    "title": "阴阳的相互依存",
+    "shortTitle": "互根互用",
+    "estimatedMinutes": 5,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_yin_yang_interdependence",
+    "supportingKnowledgePointIds": ["kp_yin_yang_relative"],
+    "prerequisiteLessonIds": ["lesson_yin_yang_relative"],
+    "summaryCardId": "card_yin_yang_interdependence",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "阴阳不是两个敌人",
+        "body": "阴阳既相互制约，也相互依存。没有阴的基础，阳无所依；没有阳的推动，阴也难以发挥作用。",
+        "keyTerms": ["互根互用", "相互依存"]
+      },
+      {
+        "type": "example",
+        "title": "活动与休息",
+        "body": "只活动不休息，难以持久；只休息不活动，也难以维持活力。二者共同形成平衡的生活节律。",
+        "everydayAnalogy": "像呼吸中的吸与呼，彼此不同，却共同完成一个过程。"
+      }
+    ],
+    "questionIds": ["q_yin_yang_interdependence_001", "q_yin_yang_interdependence_002"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本关只讲基础理论，不构成养生或治疗建议。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_yin_yang_change",
+    "moduleId": "module_yin_yang",
+    "order": 6,
+    "title": "阴阳的消长与转化",
+    "shortTitle": "消长转化",
+    "estimatedMinutes": 5,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_yin_yang_change",
+    "supportingKnowledgePointIds": ["kp_yin_yang_interdependence"],
+    "prerequisiteLessonIds": ["lesson_yin_yang_interdependence"],
+    "summaryCardId": "card_yin_yang_change",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "阴阳关系是动态的",
+        "body": "阴阳不是静止标签，而是在条件变化中此消彼长，也可能在一定条件下发生转化。",
+        "keyTerms": ["消长", "转化", "动态"]
+      },
+      {
+        "type": "example",
+        "title": "一日节律",
+        "body": "从清晨到正午，阳的趋势逐渐增强；从傍晚到夜晚，阴的趋势逐渐明显。",
+        "everydayAnalogy": "像一天的光线变化，不是突然切换，而是逐渐过渡。"
+      }
+    ],
+    "questionIds": ["q_yin_yang_change_001", "q_yin_yang_change_002"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本关只讲理论模型，不用于判断个人健康问题。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_yin_yang_application",
+    "moduleId": "module_yin_yang",
+    "order": 7,
+    "title": "阴阳能帮我们理解什么",
+    "shortTitle": "应用边界",
+    "estimatedMinutes": 5,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_yin_yang_application",
+    "supportingKnowledgePointIds": ["kp_yin_yang_change"],
+    "prerequisiteLessonIds": ["lesson_yin_yang_change"],
+    "summaryCardId": "card_yin_yang_application",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "理论框架不是诊疗结论",
+        "body": "阴阳可以帮助理解中医如何概括状态和变化，但不能替代专业辨证，也不能直接推出个人治疗方案。",
+        "keyTerms": ["应用边界", "教育用途"]
+      },
+      {
+        "type": "memory_hook",
+        "body": "学阴阳，是为了理解中医语言；遇到真实健康问题，要咨询合格医疗专业人士。"
+      }
+    ],
+    "questionIds": ["q_yin_yang_application_001", "q_yin_yang_application_002"],
+    "safetyNotice": {
+      "level": "medium",
+      "message": "本内容不提供诊断、治疗或用药建议。如有健康问题，请咨询合格医疗专业人士。",
+      "displayMode": "inline",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_yin_yang_review",
+    "moduleId": "module_yin_yang",
+    "order": 8,
+    "title": "阴阳模块小测",
+    "shortTitle": "阴阳小测",
+    "estimatedMinutes": 6,
+    "xpReward": 20,
+    "primaryKnowledgePointId": "kp_yin_yang_definition",
+    "supportingKnowledgePointIds": ["kp_yin_yang_relative", "kp_yin_yang_interdependence", "kp_yin_yang_change"],
+    "prerequisiteLessonIds": ["lesson_yin_yang_application"],
+    "summaryCardId": "card_yin_yang_definition",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "小测前回顾",
+        "body": "阴阳学习的核心不是背一组词，而是理解相对、依存、消长和转化。",
+        "keyTerms": ["相对", "互根", "消长", "转化"]
+      }
+    ],
+    "questionIds": ["q_yin_yang_definition_001", "q_yin_yang_relative_001", "q_yin_yang_interdependence_001", "q_yin_yang_change_001"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本小测仅用于知识复习。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_five_phases_concept",
+    "moduleId": "module_five_phases",
+    "order": 9,
+    "title": "五行不是五种材料",
+    "shortTitle": "五行入门",
+    "estimatedMinutes": 5,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_five_phases_concept",
+    "supportingKnowledgePointIds": [],
+    "prerequisiteLessonIds": ["lesson_yin_yang_review"],
+    "summaryCardId": "card_five_phases_concept",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "五行是一套分类关系模型",
+        "body": "木、火、土、金、水用来概括事物属性和关系，不应只理解成五种材料。",
+        "keyTerms": ["五行", "分类", "关系"]
+      }
+    ],
+    "questionIds": ["q_five_phases_concept_001"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本关只讲基础理论，不提供诊疗建议。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  },
+  {
+    "id": "lesson_five_phases_generation",
+    "moduleId": "module_five_phases",
+    "order": 10,
+    "title": "五行相生的顺序",
+    "shortTitle": "五行相生",
+    "estimatedMinutes": 5,
+    "xpReward": 10,
+    "primaryKnowledgePointId": "kp_five_phases_generation",
+    "supportingKnowledgePointIds": ["kp_five_phases_concept"],
+    "prerequisiteLessonIds": ["lesson_five_phases_concept"],
+    "summaryCardId": "card_five_phases_generation",
+    "lessonBlocks": [
+      {
+        "type": "concept",
+        "title": "相生表示资生和促进",
+        "body": "五行相生常记为木生火、火生土、土生金、金生水、水生木。",
+        "keyTerms": ["相生", "木火土金水"]
+      }
+    ],
+    "questionIds": ["q_five_phases_generation_001"],
+    "safetyNotice": {
+      "level": "low",
+      "message": "本关只讲理论关系，不用于解释个人健康问题。",
+      "displayMode": "footer",
+      "required": true
+    },
+    "contentStatus": "approved"
+  }
+]

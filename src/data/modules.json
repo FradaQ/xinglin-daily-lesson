@@ -1,0 +1,29 @@
+[
+  {
+    "id": "module_tcm_worldview",
+    "courseId": "course_tcm_foundation_001",
+    "stageTitle": "入门导览",
+    "order": 1,
+    "title": "中医怎么看人体",
+    "description": "先理解中医学习的对象、方法和边界。",
+    "learningGoals": ["理解整体观", "理解辨证论治", "区分知识学习和诊疗建议"]
+  },
+  {
+    "id": "module_yin_yang",
+    "courseId": "course_tcm_foundation_001",
+    "stageTitle": "中医基础理论",
+    "order": 2,
+    "title": "阴阳",
+    "description": "学习阴阳的相对性、互根互用、消长转化和常见误区。",
+    "learningGoals": ["理解阴阳不是固定物质", "能识别常见阴阳属性", "理解阴阳关系的动态性"]
+  },
+  {
+    "id": "module_five_phases",
+    "courseId": "course_tcm_foundation_001",
+    "stageTitle": "中医基础理论",
+    "order": 3,
+    "title": "五行",
+    "description": "学习木火土金水的分类、相生相克和中医应用边界。",
+    "learningGoals": ["理解五行是分类和关系模型", "理解相生相克", "避免机械套用五行"]
+  }
+]
